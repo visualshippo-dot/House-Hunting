@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>House Hunter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">House Hunter</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="locate.html">Offices</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Signup</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Find Your Perfect Home</h1>
+      <p>Minimal. Modern. Affordable.</p>
+    </section>
+
+    <section class="filters">
+      <div class="filter-group">
+        <label>Location</label>
+        <select id="locationFilter">
+          <option value="">All Locations</option>
+          <option value="Kangaru">Kangaru</option>
+          <option value="Kamiu">Kamiu</option>
+          <option value="Kayole">Kayole</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Type</label>
+        <select id="typeFilter">
+          <option value="">All Types</option>
+          <option value="Bedsitter">Bedsitter</option>
+          <option value="1-Bedroom">1-Bedroom</option>
+          <option value="2-Bedroom">2-Bedroom</option>
+        </select>
+      </div>
+      <div class="filter-group slider-group">
+        <label>Price: <span id="priceValue">5,000 – 15,000 KSH</span></label>
+        <input type="range" min="5000" max="15000" value="15000" step="500" id="priceSlider" />
+      </div>
+    </section>
+
+    <section class="listings" id="listings"></section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 <strong>House Hunter</strong> — Kenya's fastest way to rent.</p>
+      <p style="font-size:0.8rem; opacity:0.7; margin-top:0.5rem;">
+        Made with care in Embu & Nairobi
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
